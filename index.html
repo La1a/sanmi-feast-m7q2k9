@@ -1,0 +1,127 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>元旦家宴｜三咪喊你来吃饭喵！</title>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#a41413"><meta name="description" content="新年第一顿团圆饭，给你留了位子。轻触猫爪拆开请柬吧！">
+<meta property="og:type" content="website"><meta property="og:title" content="元旦家宴｜三咪喊你来吃饭喵！">
+<meta property="og:description" content="新年第一顿团圆饭，给你留了位子。轻触猫爪拆开请柬吧！"><meta property="og:image" content="https://la1a.github.io/sanmi-feast-m7q2k9/cover.jpg">
+<meta property="og:image:width" content="720"><meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="三只猫咪趴在红信封上"><meta property="og:url" content="https://la1a.github.io/sanmi-feast-m7q2k9/">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="元旦家宴｜三咪喊你来吃饭喵！">
+<meta name="twitter:image" content="https://la1a.github.io/sanmi-feast-m7q2k9/cover.jpg"><link rel="image_src" href="https://la1a.github.io/sanmi-feast-m7q2k9/cover.jpg">
+<link rel="preload" as="image" href="family-dinner.jpg"><link rel="icon" href="cover.jpg">
+<link rel="stylesheet" href="paper.css"><link rel="stylesheet" href="mobile.css">
+<script defer src="motion.js"></script><script defer src="qr.js"></script><script defer src="invite-data.js"></script><script defer src="invitation.js"></script>
+</head><body><img class="thumbnail" width="720" height="720" src="cover.jpg" alt="" aria-hidden="true">
+<main><div class="dinner sealed">
+<div aria-hidden="true" class="sky">
+<div class="lantern left-lamp">
+<div>
+</div>
+</div>
+<div class="lantern right-lamp">
+<div>
+</div>
+</div>
+<div class="spark outer-a">✦</div>
+<div class="spark outer-b">✦</div>
+<div class="spark outer-c">✦</div>
+<div class="spark outer-d">✦</div>
+</div>
+<div class="letter">
+<div class="stage">
+<div aria-hidden="true" class="envelope-back">
+<div class="flap lining">
+<div class="flap-paper">
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="burst">
+<div class="ray ray-a"><span>✦</span>
+</div>
+<div class="ray ray-b"><span>✦</span>
+</div>
+<div class="ray ray-c"><span>✦</span>
+</div>
+<div class="ray ray-d"><span>✦</span>
+</div>
+<div class="ray ray-e"><span>✦</span>
+</div>
+</div>
+<div class="pack">
+<div aria-hidden="true" class="leaf leaf-title">
+<img class="slice" alt="" src="family-dinner.jpg">
+</div>
+<div aria-hidden="true" class="leaf leaf-feast">
+<img class="slice" alt="" src="family-dinner.jpg">
+</div>
+<div aria-label="查看元旦家宴大图" role="group" class="paper still">
+<img aria-label="元旦家宴，三只小猫邀你来吃饭" alt="三咪邀请你来吃元旦家宴" class="poster" src="family-dinner.jpg">
+<canvas aria-hidden="true" class="effects" id="dinnerMotion"></canvas>
+</div>
+</div>
+<div aria-hidden="true" class="envelope">
+<div class="pocket">
+<div class="fold fold-left">
+</div>
+<div class="fold fold-right">
+</div>
+<div class="fold fold-front">
+</div>
+<div class="gilt">
+</div>
+<div class="plum plum-left">
+</div>
+<div class="plum plum-right">
+</div>
+</div>
+<div class="flap lid">
+<div class="flap-paper">
+<div class="inlay">
+</div>
+</div>
+</div>
+<div class="glint glint-left">✦</div>
+<div class="glint glint-right">✦</div>
+<div class="seal">
+<div class="paw">
+<div class="toe toe-a">
+</div>
+<div class="toe toe-b">
+</div>
+<div class="toe toe-c">
+</div>
+<div class="toe toe-d">
+</div>
+<div class="pad">
+</div>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="hint">
+<div>
+</div><span>轻触猫爪拆封</span>
+<div>
+</div>
+</div>
+<button aria-label="拆开家宴邀请函" class="open-target"></button>
+</div>
+<div class="info-slot">
+</div>
+</div>
+</div></main>
+<template id="greetings"><div class="cat-actions"><button aria-label="跟灰猫打招呼"></button><button aria-label="跟橘猫打招呼"></button><button aria-label="跟奶油猫打招呼"></button></div></template>
+<template id="message"><section class="details" aria-label="家宴信息">
+<div class="info"><div class="info-row"><div class="clock-icon"></div><time id="date"></time></div>
+<div class="info-row"><div class="pin-icon"></div><span id="place"></span></div></div>
+<div class="actions"><button class="send">分享给亲友</button></div></section></template>
+<section id="share" class="veil" role="dialog" aria-modal="true" aria-label="分享请柬" hidden>
+<div class="share-sheet"><button class="close" aria-label="关闭">×</button>
+<img class="card" alt="长按识别二维码，拆开元旦家宴邀请函">
+<p class="tip">长按请柬图保存或转发</p>
+<div class="choices"><button id="copy">复制链接</button><button id="save">保存请柬图</button></div>
+<input aria-label="请柬链接" id="url" readonly hidden><p class="note" role="status"></p>
+</div></section>
+<section class="veil large" role="dialog" aria-label="家宴插画" hidden><img src="family-dinner.jpg" alt="三咪喊你来吃饭喵！"><button class="close" aria-label="关闭">×</button></section>
+<noscript><style>.dinner{display:none}</style><img src="family-dinner.jpg" width="100%" alt="元旦家宴"><p style="font-size:18px;color:#fff">请开启 JavaScript 查看家宴详情。</p></noscript>
+</body></html>

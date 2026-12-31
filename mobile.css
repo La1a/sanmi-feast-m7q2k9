@@ -1,0 +1,26 @@
+html {background:#961d18;-webkit-text-size-adjust:100%}
+body {font-family:"PingFang SC","Microsoft Yahei",sans-serif}
+body,button {touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible {outline:3px solid #fff1ab;outline-offset:-4px}
+.thumbnail {position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.dinner {min-height:100svh;padding-top:calc(8px + env(safe-area-inset-top));padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+.letter {max-width:min(440px,calc(66.6svh - 112px - env(safe-area-inset-bottom) - env(safe-area-inset-top)))}
+.cat-actions button {flex:1;cursor:pointer}
+.hint span,.info-row,.actions button {font-size:16px}
+.info-row {font-variant-numeric:tabular-nums}
+[hidden] {display:none!important}
+.veil {position:fixed;z-index:10;inset:0;display:flex;overflow:auto;background:rgba(45,4,5,.84);padding:16px;align-items:flex-start;font-size:16px}
+.share-sheet {position:relative;border-radius:20px;background:#fff2d4;max-width:340px;width:100%;margin:auto;text-align:center;padding:16px 16px 6px;color:#742011}
+.card {display:block;width:100%;max-height:60vh;max-height:60svh;border-radius:10px;-webkit-touch-callout:default;user-select:auto}
+.close {position:absolute;right:4px;top:4px;width:36px;height:36px;line-height:33px;border-radius:50%;background:#fff2d4;color:#872011;font-size:26px;box-shadow:0 2px 6px #4c000242}
+.choices {display:flex;gap:10px}
+.choices button {flex:1;border-radius:12px;font-weight:bold;line-height:44px;min-height:44px;border:1px solid #cf4225;color:#b51c12}
+.choices #save {background:#bd2012;color:#fff6de}
+.tip {margin:12px 0;line-height:1.45}
+.note {margin:7px auto;font-size:14px}
+#url {font-size:16px;width:100%;margin:8px 0;border:1px solid #d9ab67;border-radius:6px;padding:8px}
+.large img {margin:auto;display:block;max-width:100%;max-height:95vh}
+.large .close {top:calc(10px + env(safe-area-inset-top));right:12px}
+@media(max-width:355px){.info-row{font-size:15px}}
+@media(orientation:landscape) and (max-height:510px){.letter{width:320px;min-width:0;max-width:100%}}
+
